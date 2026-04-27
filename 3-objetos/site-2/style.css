@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(172, 172, 172);
+}
+
+img{
+    border: solid black 4px;
+    border-radius: 100%;
+
+}
+
+.container{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+    border-radius: 20px;
+}
+
+h1, h2, h3 {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    width: 100px;
+    height: 5vh;
+    border-radius: 10px;
+    cursor: pointer;
+}

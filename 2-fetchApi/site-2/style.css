@@ -1,0 +1,24 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+img{
+    border-radius: 20px;
+    margin: 20px 0;
+
+}
+
+#btn{
+    background-color: blue;
+    color: white;
+    border: solid 1px black;
+    border-radius: 20px;
+    width: 10vh;
+    height: 40px;
+    cursor: pointer;
+}
